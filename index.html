@@ -2142,6 +2142,11 @@ footer{text-align:center;color:var(--faint);font-size:11.5px;margin-top:26px;pad
 .vchip.on{background:var(--text);color:var(--bg)}
 .ctable th.sortable{cursor:pointer;user-select:none;-webkit-user-select:none}
 .ctable th .arr{font-size:10px;margin-left:3px;color:var(--tint)}
+#vtable{table-layout:fixed;font-size:13.5px}
+#vtable th,#vtable td{padding:9px 6px}
+#vtable th:first-child,#vtable td:first-child{padding-left:14px}
+#vtable th:last-child,#vtable td:last-child{padding-right:14px}
+#vtable td:nth-child(2),#vtable td:nth-child(3),#vtable td:nth-child(4),#vtable td:nth-child(5){white-space:nowrap}
 </style></head><body>
 <input type="radio" class="tabradio" name="tab" id="t-home" checked>
 <input type="radio" class="tabradio" name="tab" id="t-leaders">
@@ -14991,7 +14996,7 @@ footer{text-align:center;color:var(--faint);font-size:11.5px;margin-top:26px;pad
 <button class='vchip' data-filter='DEF'>DEF</button>
 <button class='vchip' data-filter='K'>K</button>
 </div>
-<div class='rows'><table class='ctable' id='vtable'><thead><tr><th>Player</th><th>Pos</th><th class='num sortable' data-sort='points'>Points<span class='arr'></span></th><th>Finish</th><th class='sortable' data-sort='drafted'>Drafted<span class='arr'></span></th></tr></thead><tbody>
+<div class='rows'><table class='ctable' id='vtable'><colgroup><col style='width:32%'><col style='width:11%'><col style='width:20%'><col style='width:15%'><col style='width:22%'></colgroup><thead><tr><th>Player</th><th>Pos</th><th class='num sortable' data-sort='points'>Points<span class='arr'></span></th><th>Finish</th><th class='sortable' data-sort='drafted'>Drafted<span class='arr'></span></th></tr></thead><tbody>
 <tr class='vrow' data-pos='RB' data-points='325.4' data-pick='1' data-faab='-1'><td><b>Jahmyr Gibbs</b><span class='sub'>DET</span></td><td>RB</td><td class='num'><b>325.4</b></td><td>RB1</td><td>RB1<span class='sub'>Pick 1</span></td></tr>
 <tr class='vrow' data-pos='QB' data-points='309.04' data-pick='40' data-faab='-1'><td><b>Josh Allen</b><span class='sub'>BUF</span></td><td>QB</td><td class='num'><b>309.04</b></td><td>QB1</td><td>QB1<span class='sub'>Pick 40</span></td></tr>
 <tr class='vrow' data-pos='QB' data-points='303.26' data-pick='60' data-faab='-1'><td><b>Joe Burrow</b><span class='sub'>CIN</span></td><td>QB</td><td class='num'><b>303.26</b></td><td>QB2</td><td>QB3<span class='sub'>Pick 60</span></td></tr>
